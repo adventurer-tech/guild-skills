@@ -1,0 +1,15 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Guild",
+      "description": "Automate Guild milestones, iterations, and tickets from the terminal or AI agents.",
+      "skills": [
+        "guild-shared",
+        "guild-milestone",
+        "guild-iteration",
+        "guild-ticket"
+      ]
+    }
+  ]
+}
