@@ -3,12 +3,13 @@
   "groupings": [
     {
       "title": "Guild",
-      "description": "Automate Guild milestones, iterations, and tickets from the terminal or AI agents.",
+      "description": "Automate Guild milestones, iterations, tickets, and personal todos from the terminal or AI agents.",
       "skills": [
         "guild-shared",
         "guild-milestone",
         "guild-iteration",
-        "guild-ticket"
+        "guild-ticket",
+        "guild-todo"
       ]
     }
   ]

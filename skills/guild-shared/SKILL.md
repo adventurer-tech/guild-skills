@@ -11,17 +11,17 @@ metadata:
 
 ## Overview
 
-The `guild` CLI is a thin HTTP client for the Adventurer Public API. It does not access the database directly. All operations require a valid API key and project ID.
+The `guild` CLI is a thin HTTP client for the Adventurer Public API. It does not access the database directly. All operations require a valid API key. Project-scoped commands (`milestone`, `iteration`, `ticket`) also need a project ID; `guild todo` does not.
 
 ## When to use
 
-- Before any `guild milestone`, `guild iteration`, or `guild ticket` command.
+- Before any `guild milestone`, `guild iteration`, `guild ticket`, or `guild todo` command.
 - When the user wants to automate Guild workflows from the terminal or from an agent.
 - When unsure about global flags or auth setup.
 
 ## Prerequisites
 
-- API reachable at default `https://api.adventurer-next.36node.com`, or locally (`--api-url http://localhost:3002`).
+- API reachable at default `https://api.adventurer.tech`, or locally (`--api-url http://localhost:3002`).
 - API key from Guild Web (Settings → API Keys), **or** username/password (`POST /auth/@login`).
 - `guild` installed globally or via `npx @adventurer-tech/guild-cli`.
 
@@ -40,7 +40,7 @@ guild config init --project-id <projectId>
 guild auth status
 ```
 
-Default API: `https://api.adventurer-next.36node.com`. Local dev: `--api-url http://localhost:3002`.
+Default API: `https://api.adventurer.tech`. Local dev: `--api-url http://localhost:3002`.
 
 ## Config locations
 
